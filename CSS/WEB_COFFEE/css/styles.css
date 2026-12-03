@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #250b0e;
+  color: #f5eceb;
+  font-family: "Courier Prime", monospace;
+  min-height: 100vh;
+}
+
+/* Barra superior */
+.navbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.coffe1 {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.Menu ul {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.Menu a {
+  color: #e6d8d6;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.Menu a:hover {
+  color: #f39c12;
+}
+
+/* Sección principal (2 columnas) */
+.bienvenue-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 40px 60px;
+  min-height: calc(100vh - 84px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.bienvenue-text {
+  max-width: 520px;
+}
+
+.letragoogle {
+  font-family: "Pacifico", cursive;
+  color: #f39c12;
+  font-size: 2rem;
+  font-weight: 400;
+  margin-bottom: 14px;
+}
+
+.hero-subtitle {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #dfd0ce;
+  margin-bottom: 28px;
+}
+
+/* Botones */
+.buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #f39c12;
+  color: #250b0e;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 12px 24px;
+  border-radius: 999px;
+}
+
+.btn:hover {
+  background-color: #ffab24;
+}
+
+/* Imagen de la derecha */
+.bienvenue-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.bienvenue-image img {
+  max-width: 100%;
+  width: 440px;
+  height: auto;
+  display: block;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 850px) {
+  .bienvenue-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .bienvenue-image img {
+    width: 300px;
+  }
+}
